@@ -25,52 +25,28 @@ export const siteConfig = {
   description:
     "CyberGDPR simplifie le RGPD : comprendre vos obligations, savoir si vous êtes concerné, et trouver des pistes concrètes de mise en conformité.",
   url: resolveSiteUrl(),
-  twitter: "@your_handle",
-  defaultAuthor: "Your Name",
+  linkedin: "https://www.linkedin.com/in/lucas-paravano-cyber/",
+  twitter: undefined as string | undefined,
+  defaultAuthor: "Lucas Paravano",
   authors: [
     {
-      name: "Your Name",
-      url: "https://example.com",
-      twitter: "@your_handle",
-      // E-E-A-T signals (Person JSON-LD). All optional but high-value for
-      // authority: who the author is, what they're expert in, and verifiable
-      // profiles. `sameAs` is merged with url/twitter/github automatically.
-      bio: "Short author bio establishing expertise and credentials.",
-      jobTitle: "Founder & Editor",
-      knowsAbout: ["SEO", "Next.js", "Web Performance"],
-      sameAs: [
-        "https://www.linkedin.com/in/your-handle",
-        "https://github.com/your-org",
-      ],
+      name: "Lucas Paravano",
+      url: "https://www.linkedin.com/in/lucas-paravano-cyber/",
+      bio: "Auteur de CyberGDPR.",
+      knowsAbout: ["RGPD", "Cybersécurité"],
+      sameAs: ["https://www.linkedin.com/in/lucas-paravano-cyber/"],
     },
+    // Auteur des articles livrés avec le modèle d'origine.
+    { name: "Cyber-Courses", bio: "Auteur du modèle d'origine de ce site." },
   ],
   defaultOgImage: "/opengraph-image",
   organization: {
-    legalName: "Your Company, Inc.",
-    logo: "/icon",
-    foundingDate: "2020-01-01",
-    founder: "Your Name",
-    // Optional but high-impact: populate this once you have a Wikidata entity.
-    // Example: "https://www.wikidata.org/wiki/Q1234567"
+    // Projet personnel : ni société, ni adresse postale, ni e-mail publics.
+    legalName: "Lucas Paravano",
+    logo: "/icon.svg",
+    founder: "Lucas Paravano",
     wikidata: undefined as string | undefined,
-    sameAs: [
-      "https://twitter.com/your_handle",
-      "https://github.com/your-org",
-    ],
-    address: {
-      streetAddress: "1 Example Street",
-      addressLocality: "Paris",
-      addressRegion: "Île-de-France",
-      postalCode: "75000",
-      addressCountry: "FR",
-    },
-    contactPoint: {
-      email: "hello@example.com",
-      telephone: undefined as string | undefined,
-      contactType: "customer support",
-      areaServed: ["FR", "EU"],
-      availableLanguage: ["en", "fr", "es", "de"],
-    },
+    sameAs: ["https://www.linkedin.com/in/lucas-paravano-cyber/"],
   },
   oembed: {
     /** Consume oEmbed: turn bare URLs in posts into rich embeds. */

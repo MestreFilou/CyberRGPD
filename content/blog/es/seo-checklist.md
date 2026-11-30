@@ -2,7 +2,7 @@
 title: "Una checklist SEO para sitios de contenido"
 description: "Una checklist práctica y priorizada para sitios de contenido que quieren ganar tráfico orgánico en 2026."
 date: "2026-04-15"
-author: "Your Name"
+author: "Cyber-Courses"
 tags: ["seo", "checklist", "guide"]
 image: "https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=1600&q=80"
 ---

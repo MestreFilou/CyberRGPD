@@ -2,7 +2,7 @@
 title: "An SEO checklist for content-driven sites"
 description: "A practical, prioritized checklist for content sites that want to win organic traffic in 2026."
 date: "2026-04-15"
-author: "Your Name"
+author: "Cyber-Courses"
 tags: ["seo", "checklist", "guide"]
 image: "https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=1600&q=80"
 series: "getting-started"

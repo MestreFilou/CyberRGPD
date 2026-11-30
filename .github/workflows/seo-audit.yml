@@ -33,7 +33,7 @@ jobs:
       - name: Start server
         run: |
           npm start &
-          npx wait-on http://localhost:3000/en --timeout 60000
+          npx wait-on http://localhost:3000/fr --timeout 60000
 
       - name: SEO audit (canonical / JSON-LD / hreflang reciprocity)
         run: npm run seo:audit

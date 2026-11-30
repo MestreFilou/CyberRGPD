@@ -3,7 +3,7 @@ title: "Bienvenido al blog"
 description: "Cómo está montada esta plantilla de Next.js centrada en SEO — y qué obtienes el primer día."
 date: "2026-05-01"
 updated: "2026-05-20"
-author: "Your Name"
+author: "Cyber-Courses"
 tags: ["seo", "nextjs", "template"]
 image: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1600&q=80"
 ---

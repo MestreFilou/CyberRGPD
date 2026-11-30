@@ -11,19 +11,12 @@ export const site = defineSite({
   defaultAuthor: siteConfig.defaultAuthor,
   authors: [...siteConfig.authors],
   twitterHandle: siteConfig.twitter,
-  defaultLang: "en",
+  defaultLang: "fr",
   organization: {
     legalName: siteConfig.organization.legalName,
     logo: `${siteConfig.url}${siteConfig.organization.logo}`,
     sameAs: [...siteConfig.organization.sameAs],
     founder: siteConfig.organization.founder,
-    foundingDate: siteConfig.organization.foundingDate,
-    address: { ...siteConfig.organization.address },
-    contactPoint: {
-      ...siteConfig.organization.contactPoint,
-      areaServed: [...siteConfig.organization.contactPoint.areaServed],
-      availableLanguage: [...siteConfig.organization.contactPoint.availableLanguage],
-    },
     ...(siteConfig.organization.wikidata
       ? { wikidata: siteConfig.organization.wikidata }
       : {}),

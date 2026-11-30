@@ -103,7 +103,7 @@ export default async function AuthorPage({
           <div className="flex gap-3 text-sm">
             {author.url && (
               <Link href={author.url} className="underline">
-                Website
+                {author.url.includes("linkedin.com") ? "LinkedIn" : "Site web"}
               </Link>
             )}
             {author.twitter && (

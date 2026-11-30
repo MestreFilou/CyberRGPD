@@ -32,6 +32,8 @@ export function proxy(request: NextRequest) {
     pathname === "/sitemap.xml" ||
     pathname === "/feed.xml" ||
     pathname === "/oembed" ||
+    pathname === "/opengraph-image" ||
+    pathname === "/apple-icon" ||
     pathname === "/manifest.webmanifest" ||
     pathname === "/favicon.ico" ||
     PUBLIC_FILE.test(pathname)

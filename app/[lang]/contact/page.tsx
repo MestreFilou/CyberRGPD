@@ -25,7 +25,7 @@ export async function generateMetadata({
     lang,
     path: "/contact",
     title: "Contact",
-    description: `Get in touch with ${siteConfig.name}.`,
+    description: `Contacter l’auteur de ${siteConfig.name}.`,
   });
 }
 
@@ -39,7 +39,6 @@ export default async function ContactPage({
   const locale = lang;
   const dict = await getDictionary(locale);
   const url = `${siteConfig.url}/${lang}/contact`;
-  const { contactPoint, address } = siteConfig.organization;
   return (
     <>
       <JsonLd
@@ -56,18 +55,7 @@ export default async function ContactPage({
             "@type": "Organization",
             "@id": `${siteConfig.url}/#organization`,
             name: siteConfig.name,
-            contactPoint: {
-              "@type": "ContactPoint",
-              email: contactPoint.email,
-              telephone: contactPoint.telephone,
-              contactType: contactPoint.contactType,
-              areaServed: contactPoint.areaServed,
-              availableLanguage: contactPoint.availableLanguage,
-            },
-            address: {
-              "@type": "PostalAddress",
-              ...address,
-            },
+            sameAs: [siteConfig.linkedin],
           },
         }}
       />
@@ -79,31 +67,15 @@ export default async function ContactPage({
           items={[homeCrumb(locale, dict), { name: "Contact" }]}
         />
         <h1>Contact</h1>
-        <p>The fastest way to reach us:</p>
+        <p>
+          {siteConfig.name} est un projet personnel de {siteConfig.defaultAuthor}. Pour
+          me contacter :
+        </p>
         <ul>
           <li>
-            Email:{" "}
-            <a href={`mailto:${contactPoint.email}`}>{contactPoint.email}</a>
+            <a href={siteConfig.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn — {siteConfig.defaultAuthor}</a>
           </li>
-          {contactPoint.telephone && (
-            <li>
-              Phone:{" "}
-              <a href={`tel:${contactPoint.telephone}`}>
-                {contactPoint.telephone}
-              </a>
-            </li>
-          )}
         </ul>
-        <h2>Postal address</h2>
-        <address className="not-italic">
-          {siteConfig.organization.legalName}
-          <br />
-          {address.streetAddress}
-          <br />
-          {address.postalCode} {address.addressLocality}
-          <br />
-          {address.addressCountry}
-        </address>
       </main>
     </>
   );

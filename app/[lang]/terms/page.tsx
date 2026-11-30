@@ -24,8 +24,8 @@ export async function generateMetadata({
   return staticPageMetadata({
     lang,
     path: "/terms",
-    title: "Terms of Service",
-    description: `The terms under which you may use ${siteConfig.name}.`,
+    title: "Mentions légales",
+    description: `Éditeur, hébergeur et conditions d’utilisation de ${siteConfig.name}.`,
   });
 }
 
@@ -47,11 +47,11 @@ export default async function TermsPage({
           "@type": "WebPage",
           "@id": url,
           url,
-          name: "Terms of Service",
+          name: "Mentions légales",
           inLanguage: locale,
           isPartOf: { "@id": `${siteConfig.url}/#website` },
           about: { "@id": `${siteConfig.url}/#organization` },
-          datePublished: "2026-01-01",
+          datePublished: "2026-11-30",
         }}
       />
       <main
@@ -59,30 +59,30 @@ export default async function TermsPage({
         className="container mx-auto px-4 py-12 max-w-3xl prose dark:prose-invert"
       >
         <Breadcrumbs
-          items={[homeCrumb(locale, dict), { name: "Terms" }]}
+          items={[homeCrumb(locale, dict), { name: "Mentions légales" }]}
         />
-        <h1>Terms of Service</h1>
+        <h1>Mentions légales</h1>
         <p>
-          <em>Last updated: January 2026.</em>
+          <em>Dernière mise à jour : 30 novembre 2026.</em>
         </p>
+        <h2>Éditeur</h2>
         <p>
-          By using {siteConfig.name}, you agree to these terms. Content on this
-          site is provided as-is, without warranties.
+          {siteConfig.name} est un projet personnel, non commercial, de{" "}
+          <a href={siteConfig.linkedin} target="_blank" rel="noopener noreferrer">{siteConfig.defaultAuthor}</a>.
         </p>
-        <h2>Acceptable use</h2>
+        <h2>Hébergeur</h2>
         <p>
-          Do not scrape excessively, attempt to disrupt the service, or
-          republish content without attribution.
+          Vercel Inc., États-Unis —{" "}
+          <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.
         </p>
-        <h2>Liability</h2>
+        <h2>Nature du contenu</h2>
         <p>
-          {siteConfig.organization.legalName} is not liable for any indirect
-          damages arising from your use of this site.
+          Les contenus, le questionnaire et le plan d&apos;action ont une visée
+          pédagogique. Ils sont fournis en l&apos;état et ne constituent pas un
+          conseil juridique.
         </p>
-        <p>
-          <strong>This text is a placeholder.</strong> Replace with terms
-          reviewed by counsel before launch.
-        </p>
+        <h2>Crédits</h2>
+        <p>Site réalisé à partir du modèle « website-template » de Cyber-Courses.</p>
       </main>
     </>
   );

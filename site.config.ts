@@ -20,10 +20,10 @@ function resolveSiteUrl(): string {
 }
 
 export const siteConfig = {
-  name: "SEO Template",
-  shortName: "SEO Template",
+  name: "CyberGDPR",
+  shortName: "CyberGDPR",
   description:
-    "An SEO-optimized, internationalized Next.js starter built on shadcn/ui and @next-md-blog/core.",
+    "CyberGDPR simplifie le RGPD : comprendre vos obligations, savoir si vous êtes concerné, et trouver des pistes concrètes de mise en conformité.",
   url: resolveSiteUrl(),
   twitter: "@your_handle",
   defaultAuthor: "Your Name",

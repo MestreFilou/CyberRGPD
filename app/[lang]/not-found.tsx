@@ -23,15 +23,6 @@ type Copy = {
 };
 
 const COPY: Record<Locale, Copy> = {
-  en: {
-    eyebrow: "404",
-    heading: "Page not found",
-    description:
-      "The link you followed may be broken, or the page may have moved. Try the blog index or search instead.",
-    home: "Home",
-    blog: "Browse the blog",
-    search: "Search",
-  },
   fr: {
     eyebrow: "404",
     heading: "Page introuvable",
@@ -40,24 +31,6 @@ const COPY: Record<Locale, Copy> = {
     home: "Accueil",
     blog: "Voir le blog",
     search: "Rechercher",
-  },
-  es: {
-    eyebrow: "404",
-    heading: "Página no encontrada",
-    description:
-      "El enlace que seguiste puede estar roto, o la página se movió. Prueba el índice del blog o la búsqueda.",
-    home: "Inicio",
-    blog: "Ver el blog",
-    search: "Buscar",
-  },
-  de: {
-    eyebrow: "404",
-    heading: "Seite nicht gefunden",
-    description:
-      "Der Link ist möglicherweise defekt oder die Seite wurde verschoben. Probiere den Blog-Index oder die Suche.",
-    home: "Start",
-    blog: "Zum Blog",
-    search: "Suche",
   },
 };
 

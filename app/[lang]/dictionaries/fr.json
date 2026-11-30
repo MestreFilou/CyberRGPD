@@ -1,11 +1,11 @@
 {
   "metadata": {
     "homeTitle": "Accueil",
-    "homeDescription": "Un starter Next.js internationalisé optimisé pour le SEO.",
+    "homeDescription": "Comprendre le RGPD, savoir si vous êtes concerné, et trouver des pistes de mise en conformité.",
     "blogTitle": "Blog",
-    "blogDescription": "Articles, guides et nouveautés.",
+    "blogDescription": "Actualités CNIL, jurisprudence et articles pédagogiques sur le RGPD.",
     "searchTitle": "Recherche",
-    "searchDescription": "Rechercher dans le blog.",
+    "searchDescription": "Rechercher dans le blog et le glossaire.",
     "sitemapTitle": "Plan du site",
     "sitemapDescription": "Toutes les pages du site."
   },
@@ -50,8 +50,8 @@
     "cta": "Retour à l’accueil"
   },
   "home": {
-    "heading": "Un template Next.js orienté SEO.",
-    "subheading": "Les défauts shadcn. @next-md-blog/core. Multilingue dès le départ.",
+    "heading": "Le RGPD, expliqué simplement.",
+    "subheading": "Découvrez si vous êtes concerné, comprenez vos obligations, et avancez pas à pas vers la conformité — que vous découvriez le sujet ou que vous le pratiquiez déjà.",
     "readBlog": "Lire le blog"
   }
 }

@@ -174,3 +174,15 @@
     scroll-behavior: auto !important;
   }
 }
+
+/*
+ * Export PDF de la page profil : header/footer/nav n'ont aucun sens imprimés,
+ * et le bloc `.print-only` (masqué à l'écran via `hidden print:block`) ne doit
+ * apparaître que dans l'impression déclenchée par `window.print()`.
+ */
+@media print {
+  header,
+  footer {
+    display: none !important;
+  }
+}

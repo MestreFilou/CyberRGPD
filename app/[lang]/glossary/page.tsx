@@ -25,8 +25,8 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {};
   return {
     metadataBase: new URL(siteConfig.url),
-    title: "Glossary",
-    description: "Plain-language definitions of SEO terms.",
+    title: "Glossaire RGPD",
+    description: "Le vocabulaire du RGPD expliqué simplement : CNIL, DPO, AIPD, sous-traitant, et plus.",
     alternates: {
       canonical: `${siteConfig.url}/${lang}/glossary`,
       languages: hreflangFor(siteConfig.url, "/glossary"),
@@ -50,20 +50,20 @@ export default async function GlossaryIndex({
     <>
       <CollectionJsonLd
         url={url}
-        name="Glossary"
-        description="Plain-language definitions of SEO terms."
+        name="Glossaire RGPD"
+        description="Le vocabulaire du RGPD expliqué simplement."
         inLanguage={locale}
         items={toCollectionItems(terms, glossary, locale)}
       />
       <main id="main-content" className="container mx-auto px-4 py-12 max-w-3xl">
         <Breadcrumbs
-          items={[homeCrumb(locale, dict), { name: "Glossary" }]}
+          items={[homeCrumb(locale, dict), { name: "Glossaire" }]}
         />
         <h1 className="mt-4 text-3xl md:text-4xl font-semibold tracking-tight">
-          Glossary
+          Glossaire
         </h1>
         <p className="mt-2 text-muted-foreground">
-          Plain-language definitions of SEO terms used across the blog.
+          Le vocabulaire du RGPD expliqué simplement, terme par terme.
         </p>
         <dl className="mt-10 space-y-6">
           {terms.map((term) => (

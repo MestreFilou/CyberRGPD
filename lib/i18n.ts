@@ -1,5 +1,8 @@
-export const LOCALES = ["en", "fr", "es", "de"] as const;
-export const DEFAULT_LOCALE = "en" as const;
+// Site francophone pour l'instant — le multilingue (en/es/de) sera réintroduit
+// une fois le contenu français validé. La structure [lang]/ est conservée pour
+// que ça reste une simple extension du tableau plus tard.
+export const LOCALES = ["fr"] as const;
+export const DEFAULT_LOCALE = "fr" as const;
 
 export type Locale = (typeof LOCALES)[number];
 
@@ -12,17 +15,11 @@ export function hasLocale(value: string): value is Locale {
 }
 
 export const localeNames: Record<Locale, string> = {
-  en: "English",
   fr: "Français",
-  es: "Español",
-  de: "Deutsch",
 };
 
 export const localeLabels: Record<Locale, string> = {
-  en: "EN",
   fr: "FR",
-  es: "ES",
-  de: "DE",
 };
 
 /**

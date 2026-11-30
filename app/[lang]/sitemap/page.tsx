@@ -51,7 +51,9 @@ export default async function HtmlSitemap({
         <h2 className="text-xl font-semibold mb-3">{dict.nav.home}</h2>
         <ul className="list-disc pl-6 space-y-1">
           <li><Link href={`/${locale}`} className="underline">{dict.nav.home}</Link></li>
-          <li><Link href={`/${locale}/blog`} className="underline">{dict.metadata.blogTitle}</Link></li>
+          <li><Link href={`/${locale}/questionnaire`} className="underline">Mon rôle RGPD</Link></li>
+          <li><Link href={`/${locale}/se-conformer`} className="underline">Se conformer</Link></li>
+          <li><Link href={`/${locale}/glossary`} className="underline">Glossaire</Link></li>
           <li><Link href={`/${locale}/search`} className="underline">{dict.metadata.searchTitle}</Link></li>
         </ul>
       </section>

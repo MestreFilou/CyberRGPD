@@ -31,13 +31,15 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dict }) {
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
 
   return (
-    <header className="border-b sticky top-0 z-40 backdrop-blur bg-background/80 overflow-x-hidden max-w-full">
-      <div className="container mx-auto flex h-14 items-center justify-center gap-6 px-4 max-w-full">
+    <header className="border-b sticky top-0 z-40 backdrop-blur bg-background/80 max-w-full">
+      <div className="container mx-auto flex h-14 items-center justify-between gap-6 px-4 max-w-full">
         <Link
           href={`/${locale}`}
           className="flex items-center gap-2 font-semibold tracking-tight flex-shrink-0"
         >
-          <ShieldCheck className="h-5 w-5 text-primary" aria-hidden="true" />
+          <span className="grid h-8 w-8 place-items-center rounded-lg bg-primary text-primary-foreground shadow-sm">
+            <ShieldCheck className="h-4.5 w-4.5" aria-hidden="true" />
+          </span>
           {siteConfig.shortName}
         </Link>
 
@@ -58,7 +60,7 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dict }) {
         </nav>
 
         <div className="flex items-center gap-1 flex-shrink-0">
-          <div className="flex items-center border rounded-md overflow-hidden mr-1">
+          {LOCALES.length > 1 && <div className="flex items-center border rounded-md overflow-hidden mr-1">
             {LOCALES.map((l) => (
               <Link
                 key={l}
@@ -73,7 +75,7 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dict }) {
                 {localeLabels[l]}
               </Link>
             ))}
-          </div>
+          </div>}
           <ThemeToggle label={dict.toggleTheme} />
 
           {session?.user ? (

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { GlossaryList } from "@/components/glossary-list";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { CollectionJsonLd } from "@/components/seo/collection-jsonld";
 import { glossary } from "@/next-md-blog.config";
@@ -55,7 +55,7 @@ export default async function GlossaryIndex({
         inLanguage={locale}
         items={toCollectionItems(terms, glossary, locale)}
       />
-      <main id="main-content" className="container mx-auto px-4 py-12 max-w-3xl">
+      <main id="main-content" className="container mx-auto px-4 py-12">
         <Breadcrumbs
           items={[homeCrumb(locale, dict), { name: "Glossaire" }]}
         />
@@ -65,25 +65,14 @@ export default async function GlossaryIndex({
         <p className="mt-2 text-muted-foreground">
           Le vocabulaire du RGPD expliqué simplement, terme par terme.
         </p>
-        <dl className="mt-10 space-y-6">
-          {terms.map((term) => (
-            <div key={term.slug} className="border-b pb-6 last:border-b-0">
-              <dt className="text-lg font-semibold">
-                <Link
-                  href={`/${locale}/glossary/${term.slug}`}
-                  className="hover:underline"
-                >
-                  {(term.frontmatter.title as string) ?? term.slug}
-                </Link>
-              </dt>
-              {term.frontmatter.description && (
-                <dd className="mt-1 text-muted-foreground">
-                  {term.frontmatter.description as string}
-                </dd>
-              )}
-            </div>
-          ))}
-        </dl>
+        <GlossaryList
+          basePath={`/${locale}/glossary`}
+          terms={terms.map((t) => ({
+            slug: t.slug,
+            title: (t.frontmatter.title as string) ?? t.slug,
+            description: t.frontmatter.description as string | undefined,
+          }))}
+        />
       </main>
     </>
   );

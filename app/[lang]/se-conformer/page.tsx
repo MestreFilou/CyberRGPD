@@ -46,7 +46,7 @@ export default async function SeConformerPage({
     <ComplianceProvider>
       <ComplianceProgressBar />
 
-      <main id="main-content" className="container mx-auto px-4 py-12">
+      <main id="main-content" className="container mx-auto max-w-5xl px-4 py-12">
         <Breadcrumbs items={[homeCrumb(lang, dict), { name: "Se conformer" }]} />
 
         <div className="mt-6 mb-10 max-w-2xl">
@@ -57,15 +57,15 @@ export default async function SeConformerPage({
           <h1 className="text-3xl md:text-4xl font-bold tracking-tight">Se conformer</h1>
           <p className="mt-4 text-lg text-muted-foreground">
             Évaluez votre maturité RGPD en quelques minutes, puis suivez votre plan d&apos;action
-            personnalisé. Votre progression est sauvegardée automatiquement sur cet appareil.
+            personnalisé. Sans compte, votre progression reste dans cet onglet et s&apos;efface à sa fermeture.
           </p>
         </div>
 
-        <div className="max-w-3xl mb-14">
+        <div className="mb-14">
           <QuizEntryPoint locale={lang} />
         </div>
 
-        <div className="max-w-4xl">
+        <div>
           <ChecklistSection />
         </div>
       </main>
